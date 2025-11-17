@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover UMD | Matthew Snyder</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .discover-header {
+            height: 50vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/UMD campus.webp');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 6rem 2rem 2rem;
+        }
+
+        .discover-header h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .discover-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .why-umd {
+            background: var(--primary-white);
+            padding: 4rem 0;
+        }
+
+        .video-section {
+            background: linear-gradient(135deg, var(--marble-light) 0%, var(--primary-white) 100%);
+            padding: 4rem 0;
+        }
+
+        .experience-section {
+            background: var(--primary-white);
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .feature-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 5px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-item h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .feature-item p {
+            color: var(--accent);
+            line-height: 1.8;
+        }
+
+        .marketing-video {
+            max-width: 800px;
+            margin: 3rem auto;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .experience-item {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .experience-item i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .experience-item h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 968px) {
+            .feature-grid, .experience-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .discover-header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="index.html" class="logo">Matthew Snyder</a>
+            <div class="nav-links">
+                <a href="hobbies.html">Hobbies</a>
+                <a href="discover.html">Discover UMD</a>
+                <a href="resume.html">Resume</a>
+                <a href="career.html">Career</a>
+                <a href="game.html">Game</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="discover-header">
+        <div>
+            <h1>Discover UMD</h1>
+            <p>Where Academic Excellence Meets Outdoor Adventure</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="video-section">
+            <div class="discover-content">
+                <h2 class="section-title">Experience UMD</h2>
+                <div class="marketing-video">
+                    <iframe width="100%" height="600" src="https://www.youtube.com/embed/XcdfNVj-Isg" title="UMD Marketing Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-umd">
+            <div class="discover-content">
+                <h2 class="section-title">My UMD Journey</h2>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <h3>Boundary Waters Expedition</h3>
+                        <p>As part of UMD's Outdoor Skills course, I embarked on an unforgettable two-day expedition to the Boundary Waters, launching from Sawbill Outfitters. This immersive experience exemplifies UMD's commitment to hands-on learning, combining classroom knowledge with real-world outdoor adventures that shape both personal growth and professional development.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Perfect Campus Environment</h3>
+                        <p>UMD offers an optimal educational environment with its strategic size - large enough to provide comprehensive resources and diverse opportunities, yet intimate enough to foster meaningful connections and personalized learning experiences. This balance creates an ideal setting for academic and professional growth.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Premier Business Education</h3>
+                        <p>As a student in UMD's prestigious business school, I'm part of an elite program that represents just 6% of world business schools holding AACSB accreditation. The program boasts an exceptional 96% graduate placement rate within one year and is one of only 14 universities nationwide designated as a 3M Frontline Program school. Here, we're taught to think critically and analytically, questioning answers as much as answering questions.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Gateway to Outdoor Adventure</h3>
+                        <p>Duluth's unique geography makes UMD a paradise for outdoor enthusiasts. The city seamlessly integrates with nature, offering immediate access to countless trails, waterways, and recreational areas. This proximity to nature isn't just a luxury - it's an integral part of the UMD experience, providing endless opportunities for outdoor activities, stress relief, and personal growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="experience-section">
+            <div class="discover-content">
+                <h2 class="section-title">My Favorite Campus Spots</h2>
+                <div class="experience-grid">
+                    <div class="experience-item">
+                        <i class="fas fa-tree"></i>
+                        <h3>Bagley Nature Area</h3>
+                        <p>This 59-acre natural haven encompasses pristine forest, serene ponds, and open spaces in the northwest section of campus. Beyond being a perfect retreat for running, cross-country skiing, and quiet contemplation, it serves as a living laboratory for environmental education and field sciences. The area's old growth forest and abundant wildlife make it an invaluable resource for both academic study and personal rejuvenation.</p>
+                    </div>
+                    <div class="experience-item">
+                        <i class="fas fa-book"></i>
+                        <h3>UMD Library</h3>
+                        <p>The UMD Library stands as a cornerstone of academic excellence, offering an ideal blend of focused study environments, cutting-edge research resources, and collaborative spaces. Its modern facilities and thoughtfully designed quiet areas provide the perfect setting for productive work sessions and scholarly pursuits.</p>
+                    </div>
+                    <div class="experience-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Business School</h3>
+                        <p>Part of Minnesota's top business schools, offering excellent facilities and a curriculum that prepares students for real-world success.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Matthew Snyder. All rights reserved.</p>
+    </footer>
+</body>
+</html>

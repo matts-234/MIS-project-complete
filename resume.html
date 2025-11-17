@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Matthew Snyder</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .resume-header {
+            height: 40vh;
+            background: linear-gradient(135deg, var(--marble-light) 0%, var(--primary-white) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6rem 2rem 2rem;
+        }
+
+        .resume-header h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .resume-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .resume-section {
+            margin-bottom: 3rem;
+        }
+
+        .resume-section h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .resume-item {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: var(--primary-white);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .resume-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .resume-item h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .resume-item h4 {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .resume-item p {
+            color: var(--accent);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-category {
+            padding: 1.5rem;
+            background: var(--primary-white);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .skill-category h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .skill-list li i {
+            color: var(--primary-color);
+            margin-right: 0.5rem;
+            font-size: 0.8rem;
+        }
+
+        .download-resume {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 2rem;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .download-resume:hover {
+            background: #8b001e;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 768px) {
+            .resume-header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="index.html" class="logo">Matthew Snyder</a>
+            <div class="nav-links">
+                <a href="hobbies.html">Hobbies</a>
+                <a href="discover.html">Discover UMD</a>
+                <a href="resume.html">Resume</a>
+                <a href="career.html">Career</a>
+                <a href="game.html">Game</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="resume-header">
+        <div>
+            <h1>Matthew Snyder</h1>
+            <p>651-894-3112 | mjsnyder4315@gmail.com | Rosemount, MN</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="resume-container">
+            <section class="resume-section">
+                <h2>Summary</h2>
+                <div class="resume-item">
+                    <p>Motivated business student and entrepreneur with hands-on experience in sales, marketing, and operations through online and in-person events. Strong communicator with leadership experience, practical problem-solving skills, and a proven ability to manage multiple responsibilities effectively. Passionate about sustainability, entrepreneurship, and growth-oriented projects.</p>
+                </div>
+            </section>
+
+            <section class="resume-section">
+                <h2>Education</h2>
+                <div class="resume-item">
+                    <h3>University of Minnesota Duluth</h3>
+                    <h4>Bachelor's in Business | 2024 – 2028</h4>
+                    <p>Current student pursuing a business degree with focus on entrepreneurship and sustainability.</p>
+                </div>
+                <div class="resume-item">
+                    <h3>School of Environmental Studies</h3>
+                    <h4>High School Diploma | 2020 – 2024</h4>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-award"></i>President, Climate Club</li>
+                        <li><i class="fas fa-users"></i>Leadership Club</li>
+                        <li><i class="fas fa-eagle"></i>Eagle Scout | Boy Scouts of America</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="resume-section">
+                <h2>Experience</h2>
+                <div class="resume-item">
+                    <h3>Founder & Owner | WildSideVTG</h3>
+                    <h4>Rosemount, MN | 06/2024 – Present</h4>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-store"></i>Founded and manage an online vintage clothing business, overseeing inventory, pricing, fulfillment, and customer service.</li>
+                        <li><i class="fas fa-users"></i>Participated in major Minnesota vintage events, including Totally Rad Vintage Fest, building connections and increasing brand exposure.</li>
+                        <li><i class="fas fa-hashtag"></i>Developed digital marketing skills through Depop listings and social media engagement.</li>
+                        <li><i class="fas fa-user-friends"></i>Mentored peers in reselling and business operations, demonstrating leadership and initiative.</li>
+                    </ul>
+                </div>
+                <div class="resume-item">
+                    <h3>Sales Associate | Columbia Sportswear</h3>
+                    <h4>Eagan Outlet Mall, Eagan, MN | 12/2023 – 05/2024</h4>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-user-tie"></i>Assisted customers with product selection and purchases, providing a high-quality retail experience.</li>
+                        <li><i class="fas fa-cash-register"></i>Operated POS systems, processed transactions accurately, and supported inventory management.</li>
+                        <li><i class="fas fa-users"></i>Contributed to a positive team environment and occasionally helped train new staff.</li>
+                    </ul>
+                </div>
+                <div class="resume-item">
+                    <h3>Guest Services | Minnesota Zoo</h3>
+                    <h4>Apple Valley, MN | 06/2022 – 12/2024</h4>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-smile"></i>Provided a welcoming experience to hundreds of guests per shift, enhancing visitor satisfaction.</li>
+                        <li><i class="fas fa-cash-register"></i>Operated POS systems efficiently and handled guest inquiries professionally.</li>
+                        <li><i class="fas fa-user-friends"></i>Shadowed team members and occasionally trained new staff, gaining leadership experience.</li>
+                    </ul>
+                </div>
+                <div class="resume-item">
+                    <h3>Line Cook | Las Tortillas</h3>
+                    <h4>Rosemount, MN | 07/2021 – 06/2022</h4>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-utensils"></i>Performed multiple roles in a fast-paced kitchen environment, demonstrating flexibility and problem-solving.</li>
+                        <li><i class="fas fa-shield-alt"></i>Ensured safety and efficiency while managing kitchen equipment and food prep.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="resume-section">
+                <h2>Skills & Tools</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Business Skills</h3>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-check"></i>Customer Service & Communication</li>
+                            <li><i class="fas fa-check"></i>Sales & Event Management</li>
+                            <li><i class="fas fa-check"></i>Inventory & Financial Tracking</li>
+                            <li><i class="fas fa-check"></i>Leadership & Mentoring</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Technical Skills</h3>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-check"></i>Social Media Marketing (Depop)</li>
+                            <li><i class="fas fa-check"></i>Basic Digital Marketing</li>
+                            <li><i class="fas fa-check"></i>Analytics</li>
+                            <li><i class="fas fa-check"></i>CPR Certification</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Interests</h3>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-tshirt"></i>Vintage fashion</li>
+                            <li><i class="fas fa-leaf"></i>Sustainability</li>
+                            <li><i class="fas fa-lightbulb"></i>Entrepreneurship</li>
+                            <li><i class="fas fa-hiking"></i>Hiking</li>
+                            <li><i class="fas fa-users"></i>Community events</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <a href="files/Resume.pdf" class="download-resume" target="_blank">
+                <i class="fas fa-download"></i> Download Full Resume
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Matthew Snyder. All rights reserved.</p>
+    </footer>
+</body>
+</html>

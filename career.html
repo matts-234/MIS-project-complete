@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Goals | Matthew Snyder</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .career-header {
+            height: 40vh;
+            background: linear-gradient(135deg, var(--marble-light) 0%, var(--primary-white) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6rem 2rem 2rem;
+        }
+
+        .career-header h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .career-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .career-section {
+            margin-bottom: 4rem;
+        }
+
+        .career-section h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .career-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .career-card {
+            background: var(--primary-white);
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .career-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .career-card i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .career-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .career-card p {
+            color: var(--accent);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 4rem auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background: var(--primary-color);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1px;
+        }
+
+        .wildside-feature {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            background: var(--primary-white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 4rem;
+        }
+
+        .wildside-logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .wildside-content {
+            flex: 1;
+        }
+
+        .wildside-content h2 {
+            text-align: left;
+            margin-bottom: 1rem;
+        }
+
+        .wildside-content p {
+            color: var(--accent);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .wildside-feature {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .wildside-content h2 {
+                text-align: center;
+            }
+        }
+
+        .timeline-item {
+            padding: 2rem 0;
+            position: relative;
+            width: 50%;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--primary-color);
+            border: 4px solid var(--primary-white);
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            right: -10px;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            padding-left: 2rem;
+        }
+
+        .timeline-item:nth-child(odd) {
+            padding-right: 2rem;
+        }
+
+        .timeline-item:nth-child(even)::after {
+            left: -10px;
+        }
+
+        .timeline-content {
+            background: var(--primary-white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .timeline-content h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content p {
+            color: var(--accent);
+            line-height: 1.6;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .quote-section {
+            background: var(--marble-light);
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 4rem 0;
+        }
+
+        .quote-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .quote-content blockquote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .quote-content cite {
+            color: var(--accent);
+            font-style: normal;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .career-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .timeline::after {
+                left: 31px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 4rem !important;
+                padding-right: 0 !important;
+            }
+
+            .timeline-item::after {
+                left: 21px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="index.html" class="logo">Matthew Snyder</a>
+            <div class="nav-links">
+                <a href="hobbies.html">Hobbies</a>
+                <a href="discover.html">Discover UMD</a>
+                <a href="resume.html">Resume</a>
+                <a href="career.html">Career</a>
+                <a href="game.html">Game</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="career-header">
+        <div>
+            <h1>Career Aspirations</h1>
+            <p>Charting a Path in Sustainable Business</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="career-container">
+            <section class="career-section">
+                <div class="wildside-feature">
+                    <img src="images/WildSide VTG pfp.png" alt="WildSideVTG Logo" class="wildside-logo">
+                    <div class="wildside-content">
+                        <h2>WildSideVTG</h2>
+                        <p>As the founder of WildSideVTG, I've successfully built a thriving vintage clothing business that embodies my commitment to sustainable fashion and entrepreneurial innovation. This venture represents the perfect intersection of my business acumen and environmental values, serving as a practical application of the principles I'm studying at UMD's business school.</p>
+                    </div>
+                </div>
+                <h2>Current Aspirations</h2>
+                <div class="career-grid">
+                    <div class="career-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Academic Excellence</h3>
+                        <p>Pursuing success as a dedicated student at UMD's prestigious business program, focusing on maintaining academic excellence while actively seeking valuable internship opportunities for Summer 2026.</p>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-briefcase"></i>
+                        <h3>Professional Development</h3>
+                        <p>Targeting internship opportunities at industry leaders like Polar Semiconductor and Jack Links, aiming to gain hands-on experience in corporate operations and business strategy while applying classroom knowledge to real-world scenarios.</p>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-store"></i>
+                        <h3>Entrepreneurial Growth</h3>
+                        <p>Expanding WildSideVTG's market presence through strategic participation in premier vintage events and optimizing digital platforms to reach a wider audience while maintaining authentic, sustainable fashion principles.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="career-section">
+                <h2>WildSideVTG Success Story</h2>
+                <div class="career-grid">
+                    <div class="career-card">
+                        <i class="fas fa-store-alt"></i>
+                        <h3>Digital Foundations</h3>
+                        <p>Started on Depop, establishing a strong online presence in the vintage fashion market. Developed expertise in digital marketing, product photography, and customer engagement while building a loyal customer base.</p>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h3>Event Expansion</h3>
+                        <p>Successfully expanded into prestigious in-person events including Totally Rad Vintage Fest, Thrift Con, and the Minneapolis Vintage Market. Notable appearances at Aquatennial Night Market, Sociable Cider events, and Stillwater Tuesday Markets have significantly increased brand visibility.</p>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Future Vision</h3>
+                        <p>Leveraging entrepreneurial experience as a foundation for future business ventures, applying practical knowledge in inventory management, customer relations, and market analysis to drive growth and innovation in sustainable fashion.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quote-section">
+                <div class="quote-content">
+                    <blockquote>
+                        "Vintage fashion isn't just about style – it's about sustainability, storytelling, and creating a more conscious approach to fashion."
+                    </blockquote>
+                    <cite>— Matthew Snyder, Founder of WildSideVTG</cite>
+                </div>
+            </section>
+
+            <section class="career-section">
+                <h2>Professional Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>2024-2028</h3>
+                            <p>Bachelor's in Business at UMD, focusing on entrepreneurship and sustainable business practices</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Summer 2026</h3>
+                            <p>Targeting internships at Polar Semiconductor, Jack Links, and other industry leaders</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>2024-Present</h3>
+                            <p>Growing WildSideVTG through major vintage events and expanded digital presence</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Future Goals</h3>
+                            <p>Apply entrepreneurial experience to corporate roles while maintaining sustainable business focus</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="career-section">
+                <h2>Areas of Interest</h2>
+                <div class="career-grid">
+                    <div class="career-card">
+                        <i class="fas fa-recycle"></i>
+                        <h3>Circular Economy</h3>
+                        <p>Exploring business models that minimize waste and maximize resource efficiency through recycling and reuse principles.</p>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-tshirt"></i>
+                        <h3>Sustainable Fashion</h3>
+                        <p>Developing innovative approaches to fashion retail that prioritize environmental sustainability and ethical practices.</p>
+                    </div>
+                    <div class="career-card">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Social Enterprise</h3>
+                        <p>Creating businesses that generate both profit and positive social impact while maintaining environmental responsibility.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Matthew Snyder. All rights reserved.</p>
+    </footer>
+</body>
+</html>
